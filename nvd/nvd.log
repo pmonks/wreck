@@ -1,18 +1,22 @@
 Downloading: nvd-clojure/nvd-clojure/maven-metadata.xml from clojars
-[2026-12-01 18:55:10.905] INFO nvd-clojure - User-provided config: {:delete-config? false, :group "com.github.pmonks", :name "wreck", :version "1.0.170-SNAPSHOT", :nvd {:output-dir "../target/nvd"}}
-[2026-12-01 18:55:11.862] WARN NexusAnalyzer - Disabling Nexus analyzer - please specify the URL to a Nexus Server
-[2026-12-01 18:55:13.320] INFO Engine - Checking for updates
-[2026-12-01 18:55:16.760] INFO NvdApiDataSource - NVD API has 7,638 records in this update
-[2026-12-01 18:55:29.423] INFO NvdApiDataSource - Downloaded 7,638/7,638 (100%)
-[2026-12-01 18:55:29.424] INFO NvdApiDataSource - Completed processing batch 1/4 (25%) in 1,145ms
-[2026-12-01 18:55:29.424] INFO NvdApiDataSource - Completed processing batch 2/4 (50%) in 137ms
-[2026-12-01 18:55:29.424] INFO NvdApiDataSource - Completed processing batch 3/4 (75%) in 74ms
-[2026-12-01 18:55:29.452] INFO NvdApiDataSource - Completed processing batch 4/4 (100%) in 63ms
-[2026-12-01 18:55:29.613] INFO KnownExploitedDataSource - Updating CISA Known Exploited Vulnerability list: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
-[2026-12-01 18:55:30.103] INFO CveDB - Begin database defrag
-[2026-12-01 18:55:35.434] INFO CveDB - End database defrag (5334 ms)
-[2026-12-01 18:55:35.448] INFO Engine - Check for updates complete (22128 ms)
-[2026-12-01 18:55:35.534] INFO Engine - 
+[2026-12-08 12:58:29.402] INFO nvd-clojure - User-provided config: {:delete-config? false, :group "com.github.pmonks", :name "wreck", :version "1.0.170-SNAPSHOT", :nvd {:output-dir "../target/nvd"}}
+[2026-12-08 12:58:30.170] WARN NexusAnalyzer - Disabling Nexus analyzer - please specify the URL to a Nexus Server
+[2026-12-08 12:58:31.042] INFO Engine - Checking for updates
+[2026-12-08 12:58:33.267] INFO NvdApiDataSource - NVD API has 13,757 records in this update
+[2026-12-08 12:58:52.609] INFO NvdApiDataSource - Downloaded 10,000/13,757 (73%)
+[2026-12-08 12:59:02.483] INFO NvdApiDataSource - Downloaded 13,757/13,757 (100%)
+[2026-12-08 12:59:02.483] INFO NvdApiDataSource - Completed processing batch 1/7 (14%) in 2,237ms
+[2026-12-08 12:59:02.483] INFO NvdApiDataSource - Completed processing batch 2/7 (29%) in 330ms
+[2026-12-08 12:59:02.483] INFO NvdApiDataSource - Completed processing batch 3/7 (43%) in 187ms
+[2026-12-08 12:59:02.483] INFO NvdApiDataSource - Completed processing batch 4/7 (57%) in 169ms
+[2026-12-08 12:59:02.483] INFO NvdApiDataSource - Completed processing batch 5/7 (71%) in 175ms
+[2026-12-08 12:59:02.483] INFO NvdApiDataSource - Completed processing batch 6/7 (86%) in 104ms
+[2026-12-08 12:59:02.539] INFO NvdApiDataSource - Completed processing batch 7/7 (100%) in 73ms
+[2026-12-08 12:59:02.686] INFO KnownExploitedDataSource - Updating CISA Known Exploited Vulnerability list: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+[2026-12-08 12:59:03.006] INFO CveDB - Begin database defrag
+[2026-12-08 12:59:09.883] INFO CveDB - End database defrag (6881 ms)
+[2026-12-08 12:59:09.905] INFO Engine - Check for updates complete (38863 ms)
+[2026-12-08 12:59:10.017] INFO Engine - 
 
 Dependency-Check is an open source tool performing a best effort analysis of 3rd party dependencies; false positives and false negatives may exist in the analysis performed by the tool. Use of the tool and the reporting provided constitutes acceptance for use in an AS IS condition, and there are NO warranties, implied or otherwise, with regard to the analysis or its use. Any use of the tool and the reporting provided is at the user's risk. In no event shall the copyright holder or OWASP be held liable for any damages whatsoever arising out of or in connection with the use of this tool, the analysis performed, or the resulting report.
 
@@ -21,36 +25,36 @@ Dependency-Check is an open source tool performing a best effort analysis of 3rd
    False Positives: https://dependency-check.github.io/DependencyCheck/general/suppression.html
 
 
-[2026-12-01 18:55:35.534] INFO Engine - Analysis Started
-[2026-12-01 18:55:35.614] INFO Engine - Finished Archive Analyzer (0 seconds)
-[2026-12-01 18:55:35.620] INFO Engine - Finished File Name Analyzer (0 seconds)
-[2026-12-01 18:55:36.061] INFO Engine - Finished Jar Analyzer (0 seconds)
-[2026-12-01 18:55:36.064] INFO Engine - Finished Central Analyzer (0 seconds)
-[2026-12-01 18:55:36.065] INFO Engine - Finished Dependency Merging Analyzer (0 seconds)
-[2026-12-01 18:55:36.393] INFO Engine - Finished Hint Analyzer (0 seconds)
-[2026-12-01 18:55:36.395] INFO Engine - Finished Version Filter Analyzer (0 seconds)
+[2026-12-08 12:59:10.017] INFO Engine - Analysis Started
+[2026-12-08 12:59:10.152] INFO Engine - Finished Archive Analyzer (0 seconds)
+[2026-12-08 12:59:10.159] INFO Engine - Finished File Name Analyzer (0 seconds)
+[2026-12-08 12:59:10.319] INFO Engine - Finished Jar Analyzer (0 seconds)
+[2026-12-08 12:59:10.321] INFO Engine - Finished Central Analyzer (0 seconds)
+[2026-12-08 12:59:10.323] INFO Engine - Finished Dependency Merging Analyzer (0 seconds)
+[2026-12-08 12:59:10.412] INFO Engine - Finished Hint Analyzer (0 seconds)
+[2026-12-08 12:59:10.415] INFO Engine - Finished Version Filter Analyzer (0 seconds)
 WARNING: A restricted method in java.lang.foreign.Linker has been called
 WARNING: java.lang.foreign.Linker::downcallHandle has been called by org.apache.lucene.store.PosixNativeAccess in an unnamed module (file:/home/runner/.m2/repository/org/apache/lucene/lucene-core/9.12.3/lucene-core-9.12.3.jar)
 WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
 WARNING: Restricted methods will be blocked in a future release unless native access is enabled
 
-[2026-12-01 18:55:36.761] INFO MemorySegmentIndexInputProvider - Using MemorySegmentIndexInput and native madvise support with Java 21 or later; to disable start with -Dorg.apache.lucene.store.MMapDirectory.enableMemorySegments=false
-[2026-12-01 18:55:36.809] WARN VectorizationProvider - You are running with Java 23 or later. To make full use of the Vector API, please update Apache Lucene.
-[2026-12-01 18:55:37.853] INFO CPEAnalyzer - Created CPE Index (1 seconds)
-[2026-12-01 18:55:38.096] INFO Engine - Finished CPE Analyzer (1 seconds)
-[2026-12-01 18:55:38.099] INFO Engine - Finished False Positive Analyzer (0 seconds)
-[2026-12-01 18:55:38.104] INFO Engine - Finished NVD CVE Analyzer (0 seconds)
-[2026-12-01 18:55:38.104] WARN OssIndexAnalyzer - Disabling OSS Index analyzer due to missing user/password credentials. Authentication is now required: https://ossindex.sonatype.org/doc/auth-required
-[2026-12-01 18:55:38.108] INFO Engine - Finished Vulnerability Suppression Analyzer (0 seconds)
-[2026-12-01 18:55:38.120] INFO Engine - Finished Known Exploited Vulnerability Analyzer (0 seconds)
-[2026-12-01 18:55:38.121] INFO Engine - Finished Dependency Bundling Analyzer (0 seconds)
-[2026-12-01 18:55:38.122] INFO Engine - Finished Unused Suppression Rule Analyzer (0 seconds)
-[2026-12-01 18:55:38.140] INFO Engine - Analysis Complete (2 seconds)
-[2026-12-01 18:55:38.170] INFO ReportGenerator - Writing XML report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-report.xml
-[2026-12-01 18:55:38.243] INFO ReportGenerator - Writing HTML report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-report.html
-[2026-12-01 18:55:38.290] INFO ReportGenerator - Writing JSON report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-report.json
-[2026-12-01 18:55:38.309] INFO ReportGenerator - Writing CSV report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-report.csv
-[2026-12-01 18:55:38.311] INFO ReportGenerator - Writing SARIF report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-report.sarif
-[2026-12-01 18:55:38.317] INFO ReportGenerator - Writing JENKINS report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-jenkins.html
-[2026-12-01 18:55:38.326] INFO ReportGenerator - Writing JUNIT report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-junit.xml
-[2026-12-01 18:55:38.334] INFO ReportGenerator - Writing GITLAB report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-gitlab.json
+[2026-12-08 12:59:10.822] INFO MemorySegmentIndexInputProvider - Using MemorySegmentIndexInput and native madvise support with Java 21 or later; to disable start with -Dorg.apache.lucene.store.MMapDirectory.enableMemorySegments=false
+[2026-12-08 12:59:10.893] WARN VectorizationProvider - You are running with Java 23 or later. To make full use of the Vector API, please update Apache Lucene.
+[2026-12-08 12:59:12.660] INFO CPEAnalyzer - Created CPE Index (2 seconds)
+[2026-12-08 12:59:13.039] INFO Engine - Finished CPE Analyzer (2 seconds)
+[2026-12-08 12:59:13.044] INFO Engine - Finished False Positive Analyzer (0 seconds)
+[2026-12-08 12:59:13.053] INFO Engine - Finished NVD CVE Analyzer (0 seconds)
+[2026-12-08 12:59:13.053] WARN OssIndexAnalyzer - Disabling OSS Index analyzer due to missing user/password credentials. Authentication is now required: https://ossindex.sonatype.org/doc/auth-required
+[2026-12-08 12:59:13.056] INFO Engine - Finished Vulnerability Suppression Analyzer (0 seconds)
+[2026-12-08 12:59:13.078] INFO Engine - Finished Known Exploited Vulnerability Analyzer (0 seconds)
+[2026-12-08 12:59:13.079] INFO Engine - Finished Dependency Bundling Analyzer (0 seconds)
+[2026-12-08 12:59:13.080] INFO Engine - Finished Unused Suppression Rule Analyzer (0 seconds)
+[2026-12-08 12:59:13.093] INFO Engine - Analysis Complete (3 seconds)
+[2026-12-08 12:59:13.141] INFO ReportGenerator - Writing XML report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-report.xml
+[2026-12-08 12:59:13.245] INFO ReportGenerator - Writing HTML report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-report.html
+[2026-12-08 12:59:13.328] INFO ReportGenerator - Writing JSON report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-report.json
+[2026-12-08 12:59:13.362] INFO ReportGenerator - Writing CSV report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-report.csv
+[2026-12-08 12:59:13.366] INFO ReportGenerator - Writing SARIF report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-report.sarif
+[2026-12-08 12:59:13.376] INFO ReportGenerator - Writing JENKINS report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-jenkins.html
+[2026-12-08 12:59:13.397] INFO ReportGenerator - Writing JUNIT report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-junit.xml
+[2026-12-08 12:59:13.410] INFO ReportGenerator - Writing GITLAB report to: /home/runner/work/wreck/wreck/.nvd/../target/nvd/dependency-check-gitlab.json
